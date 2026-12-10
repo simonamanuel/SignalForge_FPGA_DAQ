@@ -1,0 +1,382 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ce76a7d8-b42e-44ba-9593-8bb2006bc01b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 13.97 16.51)
+		(size 76.2 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2a2e3abd-ca57-4956-bc52-53ed9ea8afab")
+		(property "Sheetname" "Power Supply"
+			(at 13.97 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 13.97 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 129.54)
+		(size 68.58 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "571cdc6e-1ed5-4077-80f1-47bfaa5f7188")
+		(property "Sheetname" "ADC Interface"
+			(at 15.24 128.8284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_interface.kicad_sch"
+			(at 15.24 174.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 95.25 129.54)
+		(size 74.93 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6a4d5060-7138-4e3e-9be5-9f7c204e4be4")
+		(property "Sheetname" "USB Interface"
+			(at 95.25 128.8284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_interface.kicad_sch"
+			(at 95.25 172.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 77.47)
+		(size 71.12 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6bbeabb6-a9e9-4a44-9daf-10acde3e2682")
+		(property "Sheetname" "Analog Channel 2"
+			(at 96.52 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog_ch2.kicad_sch"
+			(at 96.52 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 76.2)
+		(size 72.39 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7cf83693-5e5e-4946-8795-33a7a59d332f")
+		(property "Sheetname" "Analog Channel 1"
+			(at 15.24 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog_ch1.kicad_sch"
+			(at 15.24 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 176.53 78.74)
+		(size 82.55 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a79a078e-ff27-476d-810d-6ec1277d5571")
+		(property "Sheetname" "Connectors and Debug"
+			(at 176.53 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectors_debug.kicad_sch"
+			(at 176.53 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 175.26 16.51)
+		(size 78.74 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c4faa369-fff0-460a-8f2c-c691e0942128")
+		(property "Sheetname" "FPGA Configuration"
+			(at 175.26 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fpga_config.kicad_sch"
+			(at 175.26 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 97.79 16.51)
+		(size 68.58 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d3e0c8b2-533a-4c46-a72e-53d988ef0877")
+		(property "Sheetname" "FPGA Core"
+			(at 97.79 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fpga_core.kicad_sch"
+			(at 97.79 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignalForge"
+				(path "/ce76a7d8-b42e-44ba-9593-8bb2006bc01b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

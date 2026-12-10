@@ -1,0 +1,1137 @@
+{
+  "baseline_board_sha256": "5dde49c18a39109cc2bedecbe0527f100e3032d5bd92294df9396ed21caa66af",
+  "final_board_sha256": "aaaff6f5ad0fab895cac1966f575b56509bb3c25b7060f7ad32e103f61232ec9",
+  "drc": {
+    "unconnected_items": 0,
+    "violations": 0,
+    "schematic_mismatches": 0
+  },
+  "footprints_total": 224,
+  "moved_footprint": {
+    "reference": "C51",
+    "old_position_mm": [
+      114.25,
+      59.0
+    ],
+    "new_position_mm": [
+      114.01,
+      59.0
+    ],
+    "shift_mm": [
+      -0.24,
+      0
+    ],
+    "orientation_and_side_unchanged": true
+  },
+  "C60_unchanged": true,
+  "baseline_routing_objects": 2012,
+  "preserved_routing_objects": 1991,
+  "removed_local_routing": {
+    "0401cf81-2e04-48db-a1b5-bb765b0fcb91": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115577500,
+        59105000
+      ],
+      "end": [
+        115590000,
+        57905000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "04c55e82-118d-4d73-aa29-a0c0826c0d22": {
+      "kind": "via",
+      "net": "FTDI_D4",
+      "position": [
+        115590000,
+        57905000
+      ],
+      "diameter": 400000,
+      "drill": 200000,
+      "type": 4,
+      "layers": [
+        0,
+        2
+      ],
+      "front_tenting": 1,
+      "back_tenting": 1
+    },
+    "158e639d-b237-4e8c-a3ba-a0e883f87844": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        108490000,
+        54780000
+      ],
+      "end": [
+        109090000,
+        54330000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "262fd236-fe1c-4640-8eb2-d62bccc4929c": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        114965000,
+        59505000
+      ],
+      "end": [
+        115115000,
+        59442500
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "26424f3f-3233-4807-b53f-c66cbaa25505": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        114640000,
+        53130000
+      ],
+      "end": [
+        115240000,
+        53130000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "2d19c0b9-0158-4080-8596-547e1b6bd5d1": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        114802500,
+        59842500
+      ],
+      "end": [
+        114802500,
+        59667500
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "2d45b0f6-fffa-48c1-b02d-e57e158fea21": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        109090000,
+        54330000
+      ],
+      "end": [
+        113740000,
+        54030000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "334c827e-d48e-4fb3-8a9c-bee131e83ab6": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115190000,
+        60630000
+      ],
+      "end": [
+        114815000,
+        59955000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "38531c48-d7cf-4f6e-b808-b6381bdc3349": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        115240000,
+        53130000
+      ],
+      "end": [
+        116740000,
+        55080000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "519ce00b-fdc5-4d6a-b9fb-1081cef43cc1": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        117090000,
+        60605000
+      ],
+      "end": [
+        118740000,
+        62555000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "56abb9be-c61e-435e-a18d-50ae59c9aac3": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        116740000,
+        55080000
+      ],
+      "end": [
+        116890000,
+        57330000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "61630e55-7019-4ce8-8f16-e60221d1f9eb": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        114802500,
+        59667500
+      ],
+      "end": [
+        114965000,
+        59505000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "88f25d31-53aa-41eb-b29b-308f081d98e7": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        113740000,
+        54030000
+      ],
+      "end": [
+        114640000,
+        53130000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "8ae161ee-78f9-450f-83b5-2b3104c652e5": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115590000,
+        57905000
+      ],
+      "end": [
+        117090000,
+        60605000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "9915dd96-0cd4-4cdf-a48b-957876f77f83": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115515000,
+        59255000
+      ],
+      "end": [
+        115577500,
+        59105000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "9f97c92e-9637-4cef-8692-9021cd86f417": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        114815000,
+        59955000
+      ],
+      "end": [
+        114802500,
+        59842500
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "9fc98d17-d410-41ce-9f18-7d1930d84c9b": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115377500,
+        59392500
+      ],
+      "end": [
+        115515000,
+        59255000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "bc8cf550-e630-4b43-8487-0d658573c331": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        118990000,
+        62880000
+      ],
+      "end": [
+        121390000,
+        64380000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "c3220071-2791-45bb-a0f2-749131e2fb80": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        116890000,
+        57330000
+      ],
+      "end": [
+        116740000,
+        60180000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "d8689109-6d0e-4c0f-9aa1-568e81beb58d": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115115000,
+        59442500
+      ],
+      "end": [
+        115377500,
+        59392500
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "df0cfe1c-62f7-4c17-a2e8-0319c19c18d9": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        116740000,
+        60180000
+      ],
+      "end": [
+        118990000,
+        62880000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    }
+  },
+  "added_routing": {
+    "dc03dfbf-8539-4e2d-a21f-516d5fafd67b": {
+      "kind": "track",
+      "net": "GND",
+      "start": [
+        114785000,
+        59000000
+      ],
+      "end": [
+        115025000,
+        59000000
+      ],
+      "width": 200000,
+      "layer": "B.Cu"
+    },
+    "105fc469-cd63-415d-a167-bcbde890a6f1": {
+      "kind": "track",
+      "net": "+1V1",
+      "start": [
+        113235000,
+        59000000
+      ],
+      "end": [
+        113475000,
+        59000000
+      ],
+      "width": 200000,
+      "layer": "B.Cu"
+    },
+    "00456db3-3c6a-46b5-bcd6-ceb013d32363": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        114802500,
+        59430000
+      ],
+      "end": [
+        115590000,
+        59430000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "06d9b9c6-bb5d-46df-90d1-b24a8c0b7fa6": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        114802500,
+        60667500
+      ],
+      "end": [
+        114802500,
+        59430000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "2826bf31-cf25-4fd0-9fc2-294a097c9a9d": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115190000,
+        60630000
+      ],
+      "end": [
+        114802500,
+        60667500
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "3f58c2bb-89cc-4c19-a306-ccc6310a2084": {
+      "kind": "via",
+      "net": "FTDI_D4",
+      "position": [
+        115590000,
+        59430000
+      ],
+      "diameter": 400000,
+      "drill": 200000,
+      "type": 4,
+      "layers": [
+        0,
+        2
+      ],
+      "front_tenting": 1,
+      "back_tenting": 1
+    },
+    "6d4db4f5-7541-4299-a043-2ff48c4a3e3e": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        116690000,
+        60180000
+      ],
+      "end": [
+        118740000,
+        62555000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "c9f4f683-46c3-4550-ae61-bf53cabad420": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        116465000,
+        59755000
+      ],
+      "end": [
+        116690000,
+        59955000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "cac3ce8e-7556-409f-9623-53efd04d88bf": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        116690000,
+        59955000
+      ],
+      "end": [
+        116690000,
+        60180000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "f2e5859f-eaac-4567-b171-50ba606f6faa": {
+      "kind": "track",
+      "net": "FTDI_D4",
+      "start": [
+        115590000,
+        59430000
+      ],
+      "end": [
+        116465000,
+        59755000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "858afbef-ea63-4c84-a9ba-ca5342188fae": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        115990000,
+        59030000
+      ],
+      "end": [
+        115590000,
+        58630000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "f4f4a464-aaff-4e03-8983-cff32ecf568c": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        115590000,
+        58630000
+      ],
+      "end": [
+        115590000,
+        57905000
+      ],
+      "width": 150000,
+      "layer": "F.Cu"
+    },
+    "33897d3e-1a01-41cd-9dd1-f50a8ca0b646": {
+      "kind": "via",
+      "net": "FTDI_WR_N",
+      "position": [
+        115590000,
+        57905000
+      ],
+      "diameter": 400000,
+      "drill": 200000,
+      "type": 4,
+      "layers": [
+        0,
+        2
+      ],
+      "front_tenting": 1,
+      "back_tenting": 1
+    },
+    "48cf225c-aabf-4d69-97b2-b9bf7df624bb": {
+      "kind": "via",
+      "net": "FTDI_WR_N",
+      "position": [
+        149190000,
+        85505000
+      ],
+      "diameter": 400000,
+      "drill": 200000,
+      "type": 4,
+      "layers": [
+        0,
+        2
+      ],
+      "front_tenting": 1,
+      "back_tenting": 1
+    },
+    "739b0f6a-8acc-48f9-bc4a-54f1b4a9ba3a": {
+      "kind": "via",
+      "net": "FTDI_WR_N",
+      "position": [
+        121190000,
+        58305000
+      ],
+      "diameter": 400000,
+      "drill": 200000,
+      "type": 4,
+      "layers": [
+        0,
+        2
+      ],
+      "front_tenting": 1,
+      "back_tenting": 1
+    },
+    "311a2c92-e098-498f-907c-b1831f221fcc": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        151990000,
+        85705000
+      ],
+      "end": [
+        152990000,
+        86705000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "802785af-1501-49d6-abbe-9684f6eca5fb": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        149190000,
+        85505000
+      ],
+      "end": [
+        151990000,
+        85705000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "86f9d113-2d9c-45e9-9088-bae5ef991bcc": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        154590000,
+        92905000
+      ],
+      "end": [
+        155906300,
+        95481200
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "9c947bd6-d2e2-416f-a4dd-e389daab9058": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        152990000,
+        86705000
+      ],
+      "end": [
+        154590000,
+        92905000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "daf0536c-d1c4-4e21-88eb-85e420c42684": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        115590000,
+        57905000
+      ],
+      "end": [
+        121190000,
+        58305000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "518eb57e-6209-48b8-b852-e3001bcd8714": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        138790000,
+        75505000
+      ],
+      "end": [
+        148990000,
+        85105000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "723be7f4-8590-403f-b88b-1ec75c4c872e": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        121190000,
+        58305000
+      ],
+      "end": [
+        124190000,
+        60705000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "81fa2b49-de3a-4692-9773-29a56cbbcb04": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        135590000,
+        71905000
+      ],
+      "end": [
+        138790000,
+        75505000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "b6d49dd0-7a6f-40ec-b9ab-9472245506a2": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        148990000,
+        85105000
+      ],
+      "end": [
+        149190000,
+        85505000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "f4473b04-42c7-4ef9-b326-83085542e55f": {
+      "kind": "track",
+      "net": "FTDI_WR_N",
+      "start": [
+        124190000,
+        60705000
+      ],
+      "end": [
+        135590000,
+        71905000
+      ],
+      "width": 150000,
+      "layer": "In3.Cu"
+    },
+    "01ec159d-8978-43e6-8cb1-2df450348cfa": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        119490000,
+        63230000
+      ],
+      "end": [
+        121390000,
+        64380000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "119bb54e-abf5-4709-9964-6e07ea69a790": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        115190000,
+        53130000
+      ],
+      "end": [
+        115390000,
+        53280000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "2c834a57-932d-468d-98b2-048c18860995": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        115390000,
+        53280000
+      ],
+      "end": [
+        115540000,
+        53630000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "657308f9-16a2-4585-847e-df2ad0c6aaf9": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        115140000,
+        56380000
+      ],
+      "end": [
+        115140000,
+        58080000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "9da48d30-ba0d-4f63-94a7-780993f9b4af": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        115540000,
+        53630000
+      ],
+      "end": [
+        115140000,
+        56380000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "a27b33e5-d3cb-49c1-942b-5a3d61ab1f8c": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        115140000,
+        58080000
+      ],
+      "end": [
+        116890000,
+        60230000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "adaa6323-624b-4421-815d-6600b01686a0": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        114790000,
+        53130000
+      ],
+      "end": [
+        115190000,
+        53130000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "b0328219-25cf-4c41-be2e-de5e05771ed4": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        116890000,
+        60230000
+      ],
+      "end": [
+        116940000,
+        60380000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "b34a2022-1d62-4117-8394-842f61cdfc2b": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        113640000,
+        53930000
+      ],
+      "end": [
+        114790000,
+        53130000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "b9921b71-7cad-46e3-916e-b5a699703f34": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        118590000,
+        62380000
+      ],
+      "end": [
+        119490000,
+        63230000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "d107ec85-f559-41e3-9249-003ae84e5caf": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        108490000,
+        54780000
+      ],
+      "end": [
+        113640000,
+        53930000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    },
+    "f57b30d3-f5e4-4502-bc6b-f2e5560d3c39": {
+      "kind": "track",
+      "net": "DEBUG_0",
+      "start": [
+        116940000,
+        60380000
+      ],
+      "end": [
+        118590000,
+        62380000
+      ],
+      "width": 150000,
+      "layer": "In2.Cu"
+    }
+  },
+  "added_tracks": 33,
+  "added_vias": 4,
+  "added_track_lengths_mm": {
+    "GND": 0.24,
+    "+1V1": 0.24,
+    "FTDI_D4": 7.011133382697098,
+    "FTDI_WR_N": 59.51653108045645,
+    "DEBUG_0": 21.112234835957945
+  },
+  "all_prior_connected_pad_groups_preserved": true,
+  "connected_pad_groups_before": 298,
+  "connected_pad_groups_after": 297,
+  "net_endpoint_audit": {
+    "FTDI_WR_N": {
+      "all_schematic_endpoints_connected": true,
+      "nodes": [
+        {
+          "ref": "R53",
+          "pin": "2",
+          "pintype": "passive",
+          "position_mm": [
+            155.25,
+            94.925
+          ]
+        },
+        {
+          "ref": "U11",
+          "pin": "G13",
+          "pinfunction": "PR11B_G13",
+          "pintype": "bidirectional",
+          "position_mm": [
+            115.99,
+            59.03
+          ]
+        },
+        {
+          "ref": "U13",
+          "pin": "27",
+          "pinfunction": "ACBUS3_27",
+          "pintype": "bidirectional",
+          "position_mm": [
+            155.25,
+            93.1625
+          ]
+        }
+      ]
+    },
+    "FTDI_D4": {
+      "all_schematic_endpoints_connected": true,
+      "nodes": [
+        {
+          "ref": "U11",
+          "pin": "J12",
+          "pinfunction": "PR17D_J12",
+          "pintype": "bidirectional",
+          "position_mm": [
+            115.19,
+            60.63
+          ]
+        },
+        {
+          "ref": "U13",
+          "pin": "17",
+          "pinfunction": "ADBUS4_17",
+          "pintype": "bidirectional",
+          "position_mm": [
+            152.8375,
+            88.25
+          ]
+        }
+      ]
+    },
+    "FTDI_RXF_N": {
+      "all_schematic_endpoints_connected": true,
+      "nodes": [
+        {
+          "ref": "U11",
+          "pin": "H14",
+          "pinfunction": "PR14D_H14",
+          "pintype": "bidirectional",
+          "position_mm": [
+            116.79,
+            59.83
+          ]
+        },
+        {
+          "ref": "U13",
+          "pin": "21",
+          "pinfunction": "ACBUS0_21",
+          "pintype": "bidirectional",
+          "position_mm": [
+            152.8375,
+            90.25
+          ]
+        }
+      ]
+    },
+    "DEBUG_0": {
+      "all_schematic_endpoints_connected": true,
+      "nodes": [
+        {
+          "ref": "J6",
+          "pin": "2",
+          "pinfunction": "Pin_2_2",
+          "pintype": "passive",
+          "position_mm": [
+            150.94,
+            106.34
+          ]
+        },
+        {
+          "ref": "U11",
+          "pin": "B4",
+          "pinfunction": "PT11B_B4",
+          "pintype": "bidirectional",
+          "position_mm": [
+            108.79,
+            55.03
+          ]
+        }
+      ]
+    },
+    "FPGA_CFG2": {
+      "all_schematic_endpoints_connected": true,
+      "nodes": [
+        {
+          "ref": "R46",
+          "pin": "1",
+          "pintype": "passive",
+          "position_mm": [
+            111.325,
+            70.5
+          ]
+        },
+        {
+          "ref": "U11",
+          "pin": "R10",
+          "pinfunction": "CFG_2_R10",
+          "pintype": "input",
+          "position_mm": [
+            113.59,
+            65.43
+          ]
+        }
+      ]
+    },
+    "JTAG_TDI": {
+      "all_schematic_endpoints_connected": true,
+      "nodes": [
+        {
+          "ref": "J4",
+          "pin": "5",
+          "pinfunction": "Pin_5_5",
+          "pintype": "passive",
+          "position_mm": [
+            142.99,
+            137.11
+          ]
+        },
+        {
+          "ref": "R38",
+          "pin": "2",
+          "pintype": "passive",
+          "position_mm": [
+            118.675,
+            65.5
+          ]
+        },
+        {
+          "ref": "U11",
+          "pin": "R11",
+          "pinfunction": "TDI_R11",
+          "pintype": "input",
+          "position_mm": [
+            114.39,
+            65.43
+          ]
+        }
+      ]
+    }
+  },
+  "new_via_audit": [
+    {
+      "uuid": "3f58c2bb-89cc-4c19-a306-ccc6310a2084",
+      "net": "FTDI_D4",
+      "position_mm": [
+        115.59,
+        59.43
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "connected_layers": [
+        "F.Cu",
+        "In3.Cu"
+      ],
+      "no_pad_overlap": true
+    },
+    {
+      "uuid": "33897d3e-1a01-41cd-9dd1-f50a8ca0b646",
+      "net": "FTDI_WR_N",
+      "position_mm": [
+        115.59,
+        57.905
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "connected_layers": [
+        "F.Cu",
+        "In2.Cu"
+      ],
+      "no_pad_overlap": true
+    },
+    {
+      "uuid": "48cf225c-aabf-4d69-97b2-b9bf7df624bb",
+      "net": "FTDI_WR_N",
+      "position_mm": [
+        149.19,
+        85.505
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "connected_layers": [
+        "In2.Cu",
+        "In3.Cu"
+      ],
+      "no_pad_overlap": true
+    },
+    {
+      "uuid": "739b0f6a-8acc-48f9-bc4a-54f1b4a9ba3a",
+      "net": "FTDI_WR_N",
+      "position_mm": [
+        121.19,
+        58.305
+      ],
+      "diameter_mm": 0.4,
+      "drill_mm": 0.2,
+      "connected_layers": [
+        "In2.Cu",
+        "In3.Cu"
+      ],
+      "no_pad_overlap": true
+    }
+  ],
+  "ground_zones": [
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "connected_filled_polygons": 1,
+      "isolated_polygons": 0,
+      "filled_area_mm2": 13086.484019418944
+    },
+    {
+      "net": "GND",
+      "layer": "In4.Cu",
+      "connected_filled_polygons": 1,
+      "isolated_polygons": 0,
+      "filled_area_mm2": 13089.59883059832
+    }
+  ],
+  "stackup_outline_zone_definitions_unchanged": true,
+  "no_new_tracks_on_GND_plane_layers": true,
+  "unchanged_source_hashes": {
+    "power_supply.kicad_sch": "081f16077bddda45ca19d8c10798bcec7dbee84d02e8f5221bd45747573d094d",
+    "analog_ch1.kicad_sch": "925ca69df34e996a8aa13d8bc45ebfcc69ea237a45e7c825fe0306e59a901309",
+    "SignalForge.kicad_pro": "5d0040de6426ca65c3f79cf7cf3fe57e8621d11620a61ac0c60378a3da206ed9",
+    "SignalForge.kicad_sch": "34ec86569ddc96ba41c04d60d3e9f117971ef725d0c167a21a35f321beee2e99",
+    "fpga_config.kicad_sch": "9e8eb58ed06daae8478c5a3f9fc0686ba55d4f1dc8e36d0a0c622caf105dd078",
+    "SignalForge_FPGA.kicad_sym": "95723214a504abba26ae7139b3ba8c7b6064c51d3c1c73cdceca472459de5489",
+    "adc_interface.kicad_sch": "a6a7df6b55bcfc9ef00ee363cfb54604a5eddb52915708d1a6a8bb63e6bc08ec",
+    "usb_interface.kicad_sch": "a75915fab0a505e4107a8c417f0fc7733473ce142d796669a889ece33ac4256d",
+    "fpga_core.kicad_sch": "25eb2baef72060bcbde82d575c0aa7c0ec9f3d984d3b407bc3a9ff99134e1a25",
+    "SignalForge_Custom.kicad_sym": "dd31213dee76968f8285e2e471c3de8358a9fd7c8dc44957d7c8c5af2b871323",
+    "sym-lib-table": "a333f9603bddb7523996afb234f02293d21840d60c137a7cb14f4b51259c0979",
+    "connectors_debug.kicad_sch": "a980204b4fc5fd7ab977be24814884f9d7cd0c41f3a71fe268eac176598b3d1a",
+    "analog_ch2.kicad_sch": "9327b6ff4eebb502b718afc4ef97f3820adea1bd9d88831edf94bf4b8e64c1f2"
+  },
+  "unchanged_baseline_route_geometries": true
+}
