@@ -10,12 +10,15 @@ The PCB design is complete, and the final KiCad checks report **zero unconnected
 
 The design uses two BNC inputs, analog conditioning, an ADS7253 ADC, a Lattice ECP5 FPGA, and an FT232H USB interface. I also included the power supplies, voltage reference, FPGA configuration memory, JTAG/debug connections, and test points.
 
-```text
-BNC input 1 -> Analog front end --\
-                                +--> ADS7253 ADC --> ECP5 FPGA --> FT232H --> USB-B
-BNC input 2 -> Analog front end --/                      |
-                                                     SPI flash / JTAG
-5 V input ------> Regulators and reference -----------> support circuits
+```mermaid
+flowchart TD
+  A[Two BNC analog inputs] --> B[Analog conditioning]
+  B --> C[ADS7253 ADC]
+  C --> D[ECP5 FPGA]
+  D --> E[FT232H USB interface]
+  F[Regulators and voltage reference] --> C
+  F --> D
+  G[Configuration flash and JTAG] --> D
 ```
 
 I organized the schematic into a top-level sheet and eight child sheets. Keeping the power, FPGA core, FPGA configuration, analog channels, ADC, USB, and debug circuitry separate made the design easier to work through and check.
@@ -39,7 +42,7 @@ I laid out the design on a **six-layer, 1.6 mm FR4 board**. The dense FPGA break
 | Nominal copper thickness | 0.035 mm per layer |
 | Minimum trace width / clearance | 0.15 mm / 0.15 mm |
 | Standard breakout via | 0.40 mm diameter / 0.20 mm drill |
-| Finish selected | ENIG |
+| Finish selected for manufacturing exports | ENIG; see revision note below |
 | Solder mask | Top and bottom; vias tented on both sides |
 
 These are the settings used in KiCad. The exact stackup, tolerances, and process details would still need to be confirmed with the board manufacturer.
@@ -79,7 +82,7 @@ If I have the PCB made, I'd start with assembly inspection and rail checks, then
 ## Project files
 
 ```text
-SignalForge/
+SignalForge_FPGA_DAQ/
 ├── README.md
 ├── design/          # KiCad schematic, PCB, and custom libraries
 ├── verification/    # DRC reports, netlist, and connectivity evidence
