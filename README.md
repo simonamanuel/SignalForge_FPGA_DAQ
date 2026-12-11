@@ -1,6 +1,6 @@
 ![SignalForge KiCad PCB](images/SignalForge_3D_Top_Angled.png)
 
-# SignalForge — FPGA Data Acquisition System
+# SignalForge - FPGA Data Acquisition System
 
 SignalForge is a dual-channel mixed-signal data acquisition design that connects analog front-end circuitry and an ADS7253 ADC to a Lattice ECP5 FPGA, with an FT232H USB interface and Python host software. The project covers six-layer PCB design, RTL acquisition and DSP processing, clock-domain transport, software protocol handling, FPGA implementation, and a desktop enclosure concept.
 
