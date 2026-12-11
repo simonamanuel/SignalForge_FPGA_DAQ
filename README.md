@@ -1,102 +1,76 @@
-![Angled top-side KiCad render of SignalForge](images/SignalForge_3D_Top_Angled.png)
+![SignalForge KiCad PCB](images/SignalForge_3D_Top_Angled.png)
 
-# SignalForge — FPGA Data Acquisition PCB
+# SignalForge — FPGA Data Acquisition System
 
-I designed SignalForge to get hands-on experience taking an FPGA-based mixed-signal board from the schematic stage through PCB layout and manufacturing files. The idea was to bring two analog input channels into an ADC, connect that data path to an FPGA, and provide a USB interface to a host computer.
+SignalForge is a dual-channel mixed-signal data acquisition design that connects analog front-end circuitry and an ADS7253 ADC to a Lattice ECP5 FPGA, with an FT232H USB interface and Python host software. The project covers six-layer PCB design, RTL acquisition and DSP processing, clock-domain transport, software protocol handling, FPGA implementation, and a desktop enclosure concept.
 
-The PCB design is complete, and the final KiCad checks report **zero unconnected items, zero DRC violations, and zero schematic mismatches**. I also prepared the Gerbers, drill files, BOM, placement files, and fabrication drawings. **I haven't fabricated or tested the board yet**, so the results here describe the design and CAD verification—not measured hardware performance.
+**Project status (December 11, 2026):** The digital design has been verified in simulation and routed against the target FPGA's two *internal* clock requirements. The PCB passes the recorded KiCad DRC/connectivity checks under its saved severity settings. **Manufacturing release remains blocked** pending power-delivery/component qualification, vendor-qualified external ADC/FTDI timing and physical CDC signoff, and written manufacturer process/assembly acceptance. The board has not been fabricated or physically tested. The enclosure is a preliminary mechanical CAD concept, not an approved production housing.
 
-## What I built
-
-The design uses two BNC inputs, analog conditioning, an ADS7253 ADC, a Lattice ECP5 FPGA, and an FT232H USB interface. I also included the power supplies, voltage reference, FPGA configuration memory, JTAG/debug connections, and test points.
+## System design
 
 ```mermaid
-flowchart TD
-  A[Two BNC analog inputs] --> B[Analog conditioning]
-  B --> C[ADS7253 ADC]
-  C --> D[ECP5 FPGA]
-  D --> E[FT232H USB interface]
-  F[Regulators and voltage reference] --> C
-  F --> D
-  G[Configuration flash and JTAG] --> D
+flowchart LR
+  IN[Dual BNC inputs] --> AFE[Analog conditioning]
+  AFE --> ADC[ADS7253 dual ADC]
+  ADC --> FPGA[ECP5 FPGA: capture, trigger, DSP, FFT]
+  FPGA --> CDC[Clock-domain FIFO]
+  CDC --> USB[FT232H USB FIFO]
+  USB --> HOST[Python host, decoding and exports]
 ```
 
-I organized the schematic into a top-level sheet and eight child sheets. Keeping the power, FPGA core, FPGA configuration, analog channels, ADC, USB, and debug circuitry separate made the design easier to work through and check.
+| Subsystem | Implementation |
+|---|---|
+| Analog | Dual front ends with two BNC inputs; ADS7253 ADC |
+| FPGA | Lattice LFE5U-25F-7BG256I, 50 MHz acquisition and 60 MHz FTDI clock domains |
+| Processing | Acquisition, trigger, filtering, FFT, measurements and packet framing |
+| USB | FT232H synchronous FIFO interface |
+| Software | Python protocol/host tools, simulation and export utilities |
+| PCB | 140 × 100 mm, six-layer KiCad board with a 124 × 84 mm mounting-hole pattern |
+| Enclosure | Rev B 156 × 128 × 42.5 mm desktop housing concept, based on exported PCB STEP geometry |
 
-| Area | Main components |
-| --- | --- |
-| Analog inputs | Two BNC connectors; OPA2320AIDR and OPA320AIDBVR stages |
-| ADC and reference | ADS7253IPWR; REF5025AIDR |
-| FPGA | Lattice LFE5U-25F-7BG256I (ECP5, BGA-256) |
-| USB | FT232HL, USB-B connector, 93LC56BT-I/OT EEPROM |
-| Configuration | W25Q128JVSIQ flash; JTAG |
-| Power | Three TPS62130ARGTR regulators, inductors, and decoupling |
+The approved ADS7253 controller configures the ADC's **internal references (`CFR 0x8240`)** and applies a **16 ms startup hold**. The 0–5 V nominal input range depends on qualifying the ADC supply and reference envelope; it is not yet guaranteed under all operating conditions.
 
-## PCB layout
+## Engineering verification
 
-I laid out the design on a **six-layer, 1.6 mm FR4 board**. The dense FPGA breakout and the mix of analog and digital circuits made routing a much bigger part of the project than it would be on a simple two-layer board.
+- **RTL/integration:** existing regression suites and targeted board-level simulation passed within documented scenarios, including end-to-end behavioral ADS7253-to-host checks, packet decoding, FFT bins, FIFO stalls and reset recovery.
+- **Software:** 14 Python protocol/unit tests passed in the archived engineering campaign.
+- **FPGA implementation:** Yosys/nextpnr-ecp5 routed the design on LFE5U-25F CABGA256 speed grade 7. Final reported Fmax is **53.7346 MHz** (50 MHz acquisition target) and **107.7586 MHz** (60 MHz FTDI target). These values **do not** constitute external-I/O setup/hold closure.
+- **PCB:** the last saved native KiCad DRC reported zero electrical violations, zero unconnected items and zero schematic-parity findings under inherited rule severities. An expanded review identified a J3 footprint-filter metadata warning. A manufacturer review is still required.
+- **Manufacturing closure:** the source was frozen and successful evidence reused after dependency/hash checks. The final closure identifies **31 blocked, 178 conditional and 15 passed/no-population** component-qualification entries—not a procurement-ready BOM.
 
-| Setting | Value |
-| --- | --- |
-| Copper layers | F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu |
-| Nominal copper thickness | 0.035 mm per layer |
-| Minimum trace width / clearance | 0.15 mm / 0.15 mm |
-| Standard breakout via | 0.40 mm diameter / 0.20 mm drill |
-| Finish selected for manufacturing exports | ENIG; see revision note below |
-| Solder mask | Top and bottom; vias tented on both sides |
+Documentation: [Release decision](closure/RELEASE_DECISION.md) · [Operating envelope](closure/OPERATING_ENVELOPE.md) · [External timing / CDC handoff](closure/TIMING_CDC_HANDOFF.md) · [Manufacturer DFM request](closure/dfm/MANUFACTURER_REVIEW_REQUEST.md).
 
-These are the settings used in KiCad. The exact stackup, tolerances, and process details would still need to be confirmed with the board manufacturer.
+## Mechanical enclosure — Revision B
 
-## The routing problem I had to work through
+The enclosure was fitted against an exported KiCad STEP assembly containing 205 available solids. The CAD includes a removable lid, four mounting standoffs, two front BNC openings, a rear USB opening, side power-cable entry and ventilation. The BNC opening axes were updated to match the exported component geometry. The available solids showed no hard interference in the recorded model check.
 
-Near the end, I had one connection left open: **`FTDI_WR_N` at FPGA `U11.G13`**. The available escape routes were boxed in by the nearby `FTDI_D4` and `FTDI_RXF_N` tracks, an inner-layer `DEBUG_0` route, and decoupling components on the back of the board.
+**Unresolved fit requirements:** the USB-B connector body was absent from the exported assembly, so the USB aperture remains provisional; BNC cable mating reach/rotation, power cable strain relief, fasteners, thermal performance, and missing STEP bodies still need verification. The Rev B models are **not fabrication-approved**.
 
-Rather than disturbing the completed routing elsewhere, I focused the changes around that area. The final repair moved C51 by 0.24 mm, rebuilt the local `FTDI_D4` breakout, adjusted part of `DEBUG_0` on In2.Cu, and took `FTDI_WR_N` through In2.Cu and In3.Cu to its existing connection. It used ordinary through-vias—no microvias or schematic changes.
+- [Enclosure CAD, STEP, DXF, STL and assembly](enclosure/)
+- [Enclosure engineering review](enclosure/SignalForge_Enclosure_RevB_Engineering_Review.pdf)
+- [Enclosure geometry and checks](enclosure/SignalForge_RevB_Fitcheck.json)
 
-The preservation check shows that **1,991 of 2,012 original routing objects were unchanged**. More importantly, the final connection was closed without introducing new DRC errors.
-
-## How I checked the design
-
-I ran KiCad's native design-rule and schematic-parity checks on the saved PCB and kept the reports with the project.
-
-| Check | Before final repair | After |
-| --- | ---: | ---: |
-| Unconnected items | 1 | **0** |
-| DRC errors/warnings | 0 | **0** |
-| Schematic mismatches | 0 | **0** |
-
-I also checked the final net connections and reviewed the exported Gerbers and drill files. This confirms the CAD design is connected and passes the enabled KiCad checks; it doesn't replace electrical testing, FPGA timing analysis, or a manufacturer review.
-
-## Manufacturing files
-
-I put together a separate manufacturing package so the design is ready to send for a fabrication quote or review. It contains 13 Gerber layers and a Gerber job file, PTH/NPTH drill files, a grouped BOM, three fabrication drawings, fabrication notes, and separate top/bottom placement files.
-
-The placement files contain **151 top-side and 51 bottom-side entries**. I checked that U8, U9, and U10 were included even though their SMD packages have thermal vias. R50 and R51 are marked **Do Not Populate** and excluded from placement.
-
-## What still needs to be done
-
-The next stage would be to review the stackup and manufacturing tolerances with a fabricator, decide how to handle the exposed-pad thermal vias and stencil openings, and complete the BOM with orderable part numbers. The DNP pad openings also need to be reviewed before producing a stencil.
-
-If I have the PCB made, I'd start with assembly inspection and rail checks, then work through the clock, JTAG/FPGA programming, ADC communication, and USB transfer. After that, I could measure the actual analog performance and check timing and signal integrity. **None of those hardware tests are being claimed as complete.**
-
-## Project files
+## Repository layout
 
 ```text
-SignalForge_FPGA_DAQ/
-├── README.md
-├── design/          # KiCad schematic, PCB, and custom libraries
-├── verification/    # DRC reports, netlist, and connectivity evidence
-├── manufacturing/   # Gerbers, drill files, BOM, drawings, placement files
-└── portfolio/       # Short case study and presentation
+design/          KiCad PCB, schematic sheets and libraries
+rtl/             FPGA acquisition and DSP/FFT RTL
+tb/              Core RTL testbenches
+integration/     ADS7253/FT232H interface, clock crossing, board top, host tools and tests
+software/        Additional data processing helpers
+scripts/         Source data-generation scripts
+signoff/         Latest focused electrical verification and tool limitations
+closure/         Electrical release decisions, power/part/DFM qualification
+manufacturing/   Prior PCB manufacturing outputs (subject to manufacturer acceptance)
+verification/    Prior KiCad PCB verification evidence
+enclosure/       Rev B desktop case CAD and actual PCB STEP assembly
+portfolio/       Original presentation and case study
 ```
 
-**Short project description:** Designed and verified a six-layer FPGA data acquisition PCB in KiCad, integrating dual analog front ends, an ADS7253 ADC, Lattice ECP5 FPGA, FT232H USB interface, and regulated power. Completed the final FPGA breakout with localized multilayer rerouting, reached zero open connections and DRC violations in KiCad, and prepared the fabrication and assembly files for manufacturer review.
+## Current limitations and next steps
 
+**Do not fabricate solely on the strength of this repository.** Before authorizing PCB fabrication or assembly, establish bounded supply/load/PDN behavior, qualify components and source tolerances, obtain ECP5/FTDI external timing and physical CDC evaluation, and secure manufacturer DFM/stackup/BGA/assembly signoff. After hardware is built, measured rails, clocks, analog performance, USB operation, temperatures and reliability remain to be tested. Those physical measurements have **not** been performed.
 
-## Portfolio and documents
+The PCB design and digital/software verification are documented as engineering outcomes, not as proof of a commissioned instrument.
 
-[View Project on Portfolio](https://simonamanuel.github.io/signalforge.html) · [Engineering case study](portfolio/SignalForge_Engineering_Case_Study.pdf) · [Presentation](portfolio/SignalForge_Portfolio_Presentation.pdf)
-
-## Source and export revision note
-
-The archived KiCad source records copper finish "None", while the supplied Gerber job specifies ENIG. I have preserved both original revisions; the selected manufacturing finish is ENIG. The source and exports are not claimed to be binary-identical. Manufacturer review is required before ordering.
+[Portfolio project page](https://simonamanuel.github.io/signalforge.html)

@@ -1,0 +1,452 @@
+[
+  {
+    "net": "+1V1",
+    "ball": "G6",
+    "function": "VCC_G6"
+  },
+  {
+    "net": "+1V1",
+    "ball": "G7",
+    "function": "VCC_G7"
+  },
+  {
+    "net": "+1V1",
+    "ball": "G9",
+    "function": "VCC_G9"
+  },
+  {
+    "net": "+1V1",
+    "ball": "L10",
+    "function": "VCC_L10"
+  },
+  {
+    "net": "+1V1",
+    "ball": "L8",
+    "function": "VCC_L8"
+  },
+  {
+    "net": "+1V1",
+    "ball": "L9",
+    "function": "VCC_L9"
+  },
+  {
+    "net": "+3V3",
+    "ball": "F10",
+    "function": "VCCIO1_F10"
+  },
+  {
+    "net": "+3V3",
+    "ball": "F11",
+    "function": "VCCIO1_F11"
+  },
+  {
+    "net": "+3V3",
+    "ball": "F6",
+    "function": "VCCIO0_F6"
+  },
+  {
+    "net": "+3V3",
+    "ball": "F7",
+    "function": "VCCIO0_F7"
+  },
+  {
+    "net": "+3V3",
+    "ball": "H11",
+    "function": "VCCIO2_H11"
+  },
+  {
+    "net": "+3V3",
+    "ball": "H6",
+    "function": "VCCIO7_H6"
+  },
+  {
+    "net": "+3V3",
+    "ball": "H7",
+    "function": "VCCIO7_H7"
+  },
+  {
+    "net": "+3V3",
+    "ball": "J11",
+    "function": "VCCIO2_J11"
+  },
+  {
+    "net": "+3V3",
+    "ball": "J6",
+    "function": "VCCIO6_J6"
+  },
+  {
+    "net": "+3V3",
+    "ball": "J7",
+    "function": "VCCIO6_J7"
+  },
+  {
+    "net": "+3V3",
+    "ball": "K11",
+    "function": "VCCIO3_K11"
+  },
+  {
+    "net": "+3V3",
+    "ball": "L11",
+    "function": "VCCIO3_L11"
+  },
+  {
+    "net": "+3V3",
+    "ball": "L6",
+    "function": "VCCIO8_L6"
+  },
+  {
+    "net": "/FPGA Core/FPGA_2V5_AUX",
+    "ball": "G11",
+    "function": "VCCAUX_G11"
+  },
+  {
+    "net": "/FPGA Core/FPGA_2V5_AUX",
+    "ball": "L7",
+    "function": "VCCAUX_L7"
+  },
+  {
+    "net": "ADC_CS_N",
+    "ball": "B1",
+    "function": "PL2A_B1"
+  },
+  {
+    "net": "ADC_SCLK",
+    "ball": "B2",
+    "function": "PL2B_B2"
+  },
+  {
+    "net": "ADC_SDI",
+    "ball": "C1",
+    "function": "PL5A_C1"
+  },
+  {
+    "net": "ADC_SDO_A",
+    "ball": "C2",
+    "function": "PL5B_C2"
+  },
+  {
+    "net": "ADC_SDO_B",
+    "ball": "D1",
+    "function": "PL8A_D1"
+  },
+  {
+    "net": "CLK_50MHZ",
+    "ball": "J1",
+    "function": "PL23A/PCLKT7_1_J1"
+  },
+  {
+    "net": "DEBUG_0",
+    "ball": "B4",
+    "function": "PT11B_B4"
+  },
+  {
+    "net": "DEBUG_1",
+    "ball": "C4",
+    "function": "PT11A_C4"
+  },
+  {
+    "net": "DEBUG_2",
+    "ball": "D4",
+    "function": "PT9B_D4"
+  },
+  {
+    "net": "DEBUG_3",
+    "ball": "E4",
+    "function": "PT9A_E4"
+  },
+  {
+    "net": "FLASH_CS_N",
+    "ball": "N8",
+    "function": "PB15A/HOLDN/DI/BUSY/CSSPIN/CEN_N8"
+  },
+  {
+    "net": "FLASH_MISO",
+    "ball": "T7",
+    "function": "PB11A/D1/MISO/IO1_T7"
+  },
+  {
+    "net": "FLASH_MOSI",
+    "ball": "T8",
+    "function": "PB11B/D0/MOSI/IO0_T8"
+  },
+  {
+    "net": "FLASH_SCLK",
+    "ball": "N9",
+    "function": "CCLK/MCLK/SCK_N9"
+  },
+  {
+    "net": "FPGA_CFG0",
+    "ball": "N10",
+    "function": "CFG_0_N10"
+  },
+  {
+    "net": "FPGA_CFG1",
+    "ball": "P10",
+    "function": "CFG_1_P10"
+  },
+  {
+    "net": "FPGA_CFG2",
+    "ball": "R10",
+    "function": "CFG_2_R10"
+  },
+  {
+    "net": "FPGA_DONE",
+    "ball": "P9",
+    "function": "DONE_P9"
+  },
+  {
+    "net": "FPGA_INIT_N",
+    "ball": "T9",
+    "function": "~{INITN}_T9"
+  },
+  {
+    "net": "FPGA_PROGRAM_N",
+    "ball": "R9",
+    "function": "~{PROGRAMN}_R9"
+  },
+  {
+    "net": "FTDI_CLK_60MHZ",
+    "ball": "K16",
+    "function": "PR23C/PCLKT2_0_K16"
+  },
+  {
+    "net": "FTDI_D0",
+    "ball": "K14",
+    "function": "PR20D_K14"
+  },
+  {
+    "net": "FTDI_D1",
+    "ball": "H15",
+    "function": "PR20B_H15"
+  },
+  {
+    "net": "FTDI_D2",
+    "ball": "J14",
+    "function": "PR20C/GR_PCLK2_0_J14"
+  },
+  {
+    "net": "FTDI_D3",
+    "ball": "G16",
+    "function": "PR20A/GR_PCLK2_1_G16"
+  },
+  {
+    "net": "FTDI_D4",
+    "ball": "J12",
+    "function": "PR17D_J12"
+  },
+  {
+    "net": "FTDI_D5",
+    "ball": "H13",
+    "function": "PR17B_H13"
+  },
+  {
+    "net": "FTDI_D6",
+    "ball": "J13",
+    "function": "PR17C_J13"
+  },
+  {
+    "net": "FTDI_D7",
+    "ball": "H12",
+    "function": "PR17A_H12"
+  },
+  {
+    "net": "FTDI_OE_N",
+    "ball": "F15",
+    "function": "PR11C_F15"
+  },
+  {
+    "net": "FTDI_RD_N",
+    "ball": "E16",
+    "function": "PR11D_E16"
+  },
+  {
+    "net": "FTDI_RXF_N",
+    "ball": "H14",
+    "function": "PR14D_H14"
+  },
+  {
+    "net": "FTDI_TXE_N",
+    "ball": "G15",
+    "function": "PR14B_G15"
+  },
+  {
+    "net": "FTDI_WR_N",
+    "ball": "G13",
+    "function": "PR11B_G13"
+  },
+  {
+    "net": "GND",
+    "ball": "A1",
+    "function": "GND_A1"
+  },
+  {
+    "net": "GND",
+    "ball": "A16",
+    "function": "GND_A16"
+  },
+  {
+    "net": "GND",
+    "ball": "D15",
+    "function": "GND_D15"
+  },
+  {
+    "net": "GND",
+    "ball": "D2",
+    "function": "GND_D2"
+  },
+  {
+    "net": "GND",
+    "ball": "F8",
+    "function": "GND_F8"
+  },
+  {
+    "net": "GND",
+    "ball": "F9",
+    "function": "GND_F9"
+  },
+  {
+    "net": "GND",
+    "ball": "G10",
+    "function": "GND_G10"
+  },
+  {
+    "net": "GND",
+    "ball": "G8",
+    "function": "GND_G8"
+  },
+  {
+    "net": "GND",
+    "ball": "H1",
+    "function": "GND_H1"
+  },
+  {
+    "net": "GND",
+    "ball": "H10",
+    "function": "GND_H10"
+  },
+  {
+    "net": "GND",
+    "ball": "H16",
+    "function": "GND_H16"
+  },
+  {
+    "net": "GND",
+    "ball": "H8",
+    "function": "GND_H8"
+  },
+  {
+    "net": "GND",
+    "ball": "H9",
+    "function": "GND_H9"
+  },
+  {
+    "net": "GND",
+    "ball": "J10",
+    "function": "GND_J10"
+  },
+  {
+    "net": "GND",
+    "ball": "J8",
+    "function": "GND_J8"
+  },
+  {
+    "net": "GND",
+    "ball": "J9",
+    "function": "GND_J9"
+  },
+  {
+    "net": "GND",
+    "ball": "K10",
+    "function": "GND_K10"
+  },
+  {
+    "net": "GND",
+    "ball": "K6",
+    "function": "GND_K6"
+  },
+  {
+    "net": "GND",
+    "ball": "K7",
+    "function": "GND_K7"
+  },
+  {
+    "net": "GND",
+    "ball": "K8",
+    "function": "GND_K8"
+  },
+  {
+    "net": "GND",
+    "ball": "K9",
+    "function": "GND_K9"
+  },
+  {
+    "net": "GND",
+    "ball": "N15",
+    "function": "GND_N15"
+  },
+  {
+    "net": "GND",
+    "ball": "N2",
+    "function": "GND_N2"
+  },
+  {
+    "net": "GND",
+    "ball": "T1",
+    "function": "GND_T1"
+  },
+  {
+    "net": "GND",
+    "ball": "T12",
+    "function": "GND_T12"
+  },
+  {
+    "net": "GND",
+    "ball": "T16",
+    "function": "GND_T16"
+  },
+  {
+    "net": "GND",
+    "ball": "T5",
+    "function": "GND_T5"
+  },
+  {
+    "net": "JTAG_TCK",
+    "ball": "T10",
+    "function": "TCK_T10"
+  },
+  {
+    "net": "JTAG_TDI",
+    "ball": "R11",
+    "function": "TDI_R11"
+  },
+  {
+    "net": "JTAG_TDO",
+    "ball": "M10",
+    "function": "TDO_M10"
+  },
+  {
+    "net": "JTAG_TMS",
+    "ball": "T11",
+    "function": "TMS_T11"
+  },
+  {
+    "net": "LED_ACQ",
+    "ball": "C5",
+    "function": "PT15A_C5"
+  },
+  {
+    "net": "LED_STATUS",
+    "ball": "B5",
+    "function": "PT15B_B5"
+  },
+  {
+    "net": "LED_TRIGGER",
+    "ball": "D5",
+    "function": "PT13B_D5"
+  },
+  {
+    "net": "LED_USB",
+    "ball": "E5",
+    "function": "PT13A_E5"
+  }
+]

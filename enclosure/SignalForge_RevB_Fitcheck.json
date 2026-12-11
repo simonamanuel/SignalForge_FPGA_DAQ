@@ -1,0 +1,91 @@
+{
+  "revision": "B - STEP integrated concept",
+  "status": "Mechanical concept only - NOT qualified for fabrication",
+  "source_step_file": "SignalForge_PCB_Assembly.step",
+  "source_step_sha256": "1175d4d05db51c3a92a34908d3e5a80eb75e3cee33433c55c6b5b2b83fee93f8",
+  "step_solid_count": 205,
+  "pcb_transform_mm": "x_source-42, y_source+164, z_source+12 (no rotation or mirror of actual STEP)",
+  "actual_step_assembly_bbox_enclosure_mm": {
+    "xmin": 8.0,
+    "xmax": 148.0,
+    "ymin": 14.0,
+    "ymax": 114.0,
+    "zmin": 9.4919,
+    "zmax": 27.4125
+  },
+  "actual_step_pcb_bbox_mm": {
+    "xmin": 8.0,
+    "xmax": 148.0,
+    "ymin": 14.0,
+    "ymax": 114.0,
+    "zmin": 11.9851,
+    "zmax": 13.5249
+  },
+  "pcb_mount_grid_mm": [
+    124,
+    84
+  ],
+  "case_outer_mm": [
+    156,
+    128,
+    42.5
+  ],
+  "case_wall_mm": 3.2,
+  "lid_inner_surface_z_mm": 39.5,
+  "modelled_component_min_z_mm": 9.4919,
+  "modelled_component_max_z_mm": 27.4125,
+  "modelled_component_floor_gap_mm": 6.2919,
+  "modelled_component_lid_gap_mm": 12.0875,
+  "real_bnc_axes_enclosure_mm": [
+    {
+      "solid_index": 31,
+      "axis_y_mm": 44.0,
+      "axis_z_mm": 20.695,
+      "min_x_from_front_mm": 8.52,
+      "axis_x_step_mm": 62.62
+    },
+    {
+      "solid_index": 79,
+      "axis_y_mm": 81.0,
+      "axis_z_mm": 20.695,
+      "min_x_from_front_mm": 8.52,
+      "axis_x_step_mm": 62.62
+    }
+  ],
+  "front_hole_diameter_mm": 22,
+  "bypass_old_front_axis_height_mm": 23,
+  "corrected_bnc_axis_height_mm": 20.695,
+  "bnc_axial_recess_from_front_wall_mm": 8.52,
+  "j5_usb": {
+    "pcb_footprint": "Connector_USB:USB_B_Lumberg_2411_02_Horizontal",
+    "placement_global_kicad_mm": [
+      174,
+      100
+    ],
+    "footprint_fab_xy_box_enclosure_mm": {
+      "x_min": 130.76,
+      "x_max": 147.16,
+      "y_min": 56.75,
+      "y_max": 68.75
+    },
+    "actual_3d_model_in_step": false,
+    "rear_opening_mm": [
+      19,
+      16
+    ],
+    "rear_opening_center_yz_mm": [
+      64,
+      21
+    ],
+    "note": "USB physical body and insertion path are NOT verified. Proxy envelope height is illustration only."
+  },
+  "physical_interference_test": "Exact CAD solids against base and lid; overlaps >0.002 mm^3 reported",
+  "detected_clashes": [],
+  "limits": [
+    "Some PCB parts lack STEP 3D bodies (notably J5 USB-B).",
+    "BNC plug bayonet coupling and reach have not been modeled.",
+    "J3 side cable feedthrough/strain relief is provisional.",
+    "Lid fastener threads/inserts and thermal/EMI requirements are not qualified.",
+    "STEP geometry does not establish actual tolerance stackups."
+  ]
+}
