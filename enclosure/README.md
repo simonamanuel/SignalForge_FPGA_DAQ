@@ -4,6 +4,14 @@
 
 This revision is based on the KiCad STEP assembly uploaded on December 11, 2026. It does not alter the PCB, electronics, or the engineering-project ZIP. All dimensions are millimetres.
 
+## 3D enclosure previews
+
+![Rev B SignalForge enclosure — closed model](../images/SignalForge_Enclosure_RevB_Closed.jpg)
+
+![Rev B SignalForge enclosure — removable lid separated from base](../images/SignalForge_Enclosure_RevB_Exploded.jpg)
+
+*Actual Revision B case meshes; mechanical concept only, with PCB and electronic components omitted from these renders.*
+
 ## What changed from Rev A
 
 - Integrated **all 205 STEP solids** into an enclosure assembly, including the real PCB, two real BNC bodies and available other components.
@@ -17,13 +25,13 @@ This revision is based on the KiCad STEP assembly uploaded on December 11, 2026.
 ## Useful files
 
 - `SignalForge_Enclosure_RevB_AutoCAD_Mac_Compact.dxf`: **recommended on Mac**; compact shaded mesh preview of the actual Rev B base and lid, with a J5 footprint outline. For the full fitted-component visualization, see the separately preserved enclosure archive.
-- `SignalForge_Enclosure_RevB_AutoCAD_Mac_3D.dxf`: full view of all available STEP components; larger file, open in AutoCAD Mac, select isometric and Shaded. Layers: `CASE_LID`, `CASE_BASE`, `PCB_STEP_BODY`, `BNC_REAL_STEP`, `PCB_COMPONENTS_STEP`, `USB_J5_FOOTPRINT_ONLY`.
+- The larger full-component AutoCAD DXF is retained in the separate Rev B archive; it is **not** tracked in this GitHub repository.
 - `SignalForge_Enclosure_RevB_Dimensioned_2D.dxf`: editable top/front/rear drawings, port locations and notes.
-- `SignalForge_Enclosure_RevB_Full_Assembly.step`: real fitted STEP solids + enclosure components; use an OCC/STEP-capable 3D CAD application for true solid CAD assembly.
+- The complete assembled-PCB STEP and the 37 MB fitted solid assembly are retained in the separate enclosure archive, not this repository.
 - Separate `..._Base.step`, `..._Lid.step`, and `.stl` bodies: manufacturing-intent geometry only after fit checks/fastener review.
 - `SignalForge_Enclosure_RevB_Engineering_Review.pdf`: two-page technical illustration and current mechanical release gates.
 - `SignalForge_RevB_Fitcheck.json`: exact geometry and interference assessment.
-- The source `SignalForge_PCB_Assembly.step` is included as a reference copy.
+- The original exported PCB assembly STEP is retained in the separate enclosure archive.
 
 ## Remaining fit gates (do not skip for actual fabrication)
 

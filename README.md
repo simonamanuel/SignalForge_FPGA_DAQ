@@ -42,6 +42,12 @@ Documentation: [Release decision](closure/RELEASE_DECISION.md) · [Operating env
 
 ## Mechanical enclosure — Revision B
 
+| Rev B — closed housing | Rev B — cover removed (exploded CAD view) |
+|:---:|:---:|
+| ![SignalForge Rev B enclosure — closed 3D CAD model](images/SignalForge_Enclosure_RevB_Closed.jpg) | ![SignalForge Rev B enclosure — lid raised above base in 3D CAD](images/SignalForge_Enclosure_RevB_Exploded.jpg) |
+
+*Rendered from the actual Revision B enclosure CAD meshes. The images show the case concept, not a fabricated device; the populated PCB is omitted from these views.*
+
 The enclosure was fitted against an exported KiCad STEP assembly containing 205 available solids. The CAD includes a removable lid, four mounting standoffs, two front BNC openings, a rear USB opening, side power-cable entry and ventilation. The BNC opening axes were updated to match the exported component geometry. The available solids showed no hard interference in the recorded model check.
 
 **Unresolved fit requirements:** the USB-B connector body was absent from the exported assembly, so the USB aperture remains provisional; BNC cable mating reach/rotation, power cable strain relief, fasteners, thermal performance, and missing STEP bodies still need verification. The Rev B models are **not fabrication-approved**.
@@ -63,7 +69,7 @@ signoff/         Latest focused electrical verification and tool limitations
 closure/         Electrical release decisions, power/part/DFM qualification
 manufacturing/   Prior PCB manufacturing outputs (subject to manufacturer acceptance)
 verification/    Prior KiCad PCB verification evidence
-enclosure/       Rev B desktop case CAD and actual PCB STEP assembly
+enclosure/       Rev B desktop case CAD, drawings and mechanical fit documentation
 portfolio/       Original presentation and case study
 ```
 
